@@ -1,0 +1,14 @@
+article{
+    background-color: rgb(23, 160, 114);
+    text-align: center;
+    #rabbi{
+        display: none;
+    }
+    span{
+        color: brown;
+       display: block;
+       width:250px;
+       height:50;
+       border: 2px solid red;
+    }
+}

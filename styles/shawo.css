@@ -1,0 +1,17 @@
+.blog{
+    background-color: brown;
+    width: 400px;
+   margin: 50px;
+   box-shadow:20px 10px 30px cornflowerblue;
+}
+#header{
+    
+    background-color: aqua;
+    background-image:url(image/car.jpg);
+    background-position:center;
+    background-size: cover;
+    height:700px;
+    text-align:center;
+    font-size:4rem;
+    color:blue;
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced selectors</title>
+    <style>
+        /* tag selector */
+        p {}
+        /* class selector */
+        .class{}
+        /* id selector */
+        #id{}
+        ol,ul, .h23 {
+            background-color: aquamarine;
+        }
+        .red{
+            color: rgb(196, 21, 102);
+        }
+        .bold{
+           font-weight:bold;
+        }
+        .uncomen{
+            color:rgb(34, 14, 211);
+        }
+        .uncomen.bold{
+           font-size: 2rem;
+        }
+        article{
+        background-color: aqua;
+        }
+        article p{
+            color: rgb(67, 11, 145);
+        }
+         article > p{
+            color: rgb(144, 14, 96);
+         }
+      
+
+
+    </style>
+</head>
+<body>
+    <h2>this is head line 1</h2>
+    <h2>this is head line 2</h2>
+    <h2 class="h23">this is head line 3</h2>
+    <h2>this is head line 4</h2>
+    <p>htis is a smal pragraph.</p>
+    <article>
+        <h3>pragrap line head</h3>
+        <p>aita akta soto story </p>
+         <p>aita akta soto story </p>
+         </article>
+
+     <article>
+        <h3>pragrap line head</h3>
+        <p>aita akta soto story </p>
+         <p>aita akta soto story </p>
+<div>
+    <p>vid div div div div</p>
+     <p>vid div div div div</p>
+
+
+</div>
+    </article>
+    <ol>
+        <li>time 1</li>
+        <li class=" red bold">time 2</li>
+        <li>time 3</li>
+        <li class="bold">time 4</li>
+    </ol>
+    <ul>
+        <li>Item 1</li>
+        <li class="uncomen bold">item 2</li>
+        <li class="bold">itme 3</li>
+        <li>itme 4</li>
+    </ul>
+</body>
+</html>
